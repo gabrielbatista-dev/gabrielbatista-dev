@@ -20,5 +20,5 @@ Tenho interesse em desenvolvimento de software e ciência de dados, e estou usan
 
 ## Contato
 
-- LinkedIn: em breve
+- LinkedIn: https://www.linkedin.com/in/gabrielbatistadev
 - E-mail: gbatistasouza14@gmail.com
