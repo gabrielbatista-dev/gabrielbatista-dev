@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá, eu sou o Gabriel 👋
 
-<!--
-**gabrielbatista-dev/gabrielbatista-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Computação na UFCI/MG (ex-CEFET-MG), campus Timóteo, com previsão de formatura em 2027.
 
-Here are some ideas to get you started:
+Faço parte da [@CommitJr](https://github.com/CommitJr), empresa júnior de computação, onde trabalho como desenvolvedor em projetos com clientes reais, como sites, chatbots e sistemas web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse em desenvolvimento de software e ciência de dados, e estou usando essas férias para construir projetos pessoais. Eles vão aparecer aqui aos poucos.
+
+## Tecnologias que uso
+
+- **Linguagens:** Java, Python, JavaScript
+- **Dados:** pandas
+- **Web:** React, HTML, CSS
+- **Ferramentas:** Git, GitHub
+
+## No momento
+
+- Desenvolvendo projetos pessoais para o portfólio
+- Estudando Java e estruturas de dados
+
+## Contato
+
+- LinkedIn: em breve
+- E-mail: gbatistasouza14@gmail.com
